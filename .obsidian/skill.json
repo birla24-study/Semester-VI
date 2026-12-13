@@ -1,0 +1,8 @@
+{
+  "entries": [
+    {
+      "path": "/home/shakya/.gemini/config/skills",
+      "include_only": ["course-gate-mapper"]
+    }
+  ]
+}

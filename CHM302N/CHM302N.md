@@ -21,3 +21,65 @@ Organometallic chemistry: 18e rule and its exceptions, isolobal and isoelectroni
 Molecular Magnetism: Paramagnetism, Diamagnetism and Ferromagnetism, Neel and Curie Temperature, Magnetic Susceptibility.
 
 Inorganic Chemistry of Biological Systems: Essential and trace elements in biological systems, energy sources for life, metalloporphyrins, dioxygen binding, transport, and utilization.
+
+### GATE
+
+#### Physical Chemistry
+- [ ] **[[Group Theory]]**
+  - [ ] Lecture 01
+  - [ ] Lecture 02
+  - [ ] Lecture 03
+  - [ ] Lecture 04
+  - [ ] Lecture 05
+  - [ ] Lecture 06
+  - [ ] Lecture 07
+  - [ ] Lecture 08
+  - [ ] Lecture 09
+  - [ ] Lecture 10
+
+#### Inorganic Chemistry
+- [ ] **[[Coordination Chemistry]]**
+  - [ ] Lecture 01
+  - [ ] Lecture 02
+  - [ ] Lecture 03
+  - [ ] Lecture 04
+  - [ ] Lecture 05
+  - [ ] Lecture 06
+  - [ ] Lecture 07
+  - [ ] Lecture 08
+  - [ ] Lecture 09
+  - [ ] Lecture 10
+  - [ ] Lecture 11
+  - [ ] Lecture 12
+  - [ ] Lecture 13
+  - [ ] Lecture 14
+  - [ ] Lecture 15
+  - [ ] Lecture 16
+  - [ ] Lecture 17
+  - [ ] Lecture 18
+- [ ] **[[Organometallics]]**
+  - [ ] Lecture 01
+  - [ ] Lecture 02
+  - [ ] Lecture 03
+  - [ ] Lecture 04
+  - [ ] Lecture 05
+  - [ ] Lecture 06
+  - [ ] Lecture 07
+  - [ ] Lecture 08
+  - [ ] Lecture 09
+  - [ ] Lecture 10
+  - [ ] Lecture 11
+  - [ ] Lecture 12
+  - [ ] Lecture 13
+  - [ ] Lecture 14
+- [ ] **[[F-Block]]**
+  - [ ] Lecture 01
+  - [ ] Lecture 02
+- [ ] **[[Bioinorganic]]**
+  - [ ] Lecture 01
+  - [ ] Lecture 02
+  - [ ] Lecture 03
+  - [ ] Lecture 04
+  - [ ] Lecture 05
+- [ ] **[[Acid Base Chemistry]]**
+  - [ ] Lecture 01
